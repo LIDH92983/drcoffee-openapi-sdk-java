@@ -5,10 +5,14 @@ import java.util.Map;
 
 public class MainTestSdk {
   public static void main(String[] args) {
+    // 创建 DrCoffee SDK 实例
+    // clientId: 你在 DrCoffee 平台申请的客户端 ID
+    // secretKey: 对应的客户端密钥
+    // baseUrl: DrCoffee API 网关地址
     DrCoffeeSdk sdk = new DrCoffeeSdk(
-        "client-20250324140412-71687eaf07fc6000c8b44200cf6dcfcc5763bb8f1df767bec30a665ab26a14",
-        "8JVZ2IO0PPQHUOKNNHS0GZTZ9ABRPPC5N6WFXIZYI9W",
-        "https://test.t8s.dr-coffee.cn"
+        "your-client-id",      // 替换为实际 clientId
+        "your-secret-key",     // 替换为实际 secretKey
+        "host" // 替换为实际 API 网关地址
     );
 
     // 获取 token
