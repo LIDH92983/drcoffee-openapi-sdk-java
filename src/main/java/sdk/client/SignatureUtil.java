@@ -1,4 +1,4 @@
-package client;
+package sdk.client;
 
 import javax.crypto.Mac;
 import javax.crypto.spec.SecretKeySpec;

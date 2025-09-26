@@ -1,4 +1,4 @@
-package exception;
+package sdk.exception;
 
 
 public class ApiException extends RuntimeException {

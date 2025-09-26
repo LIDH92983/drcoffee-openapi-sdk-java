@@ -1,6 +1,6 @@
 package sdk;
 
-import client.OpenApiClient;
+import sdk.client.OpenApiClient;
 import java.util.List;
 import java.util.Map;
 

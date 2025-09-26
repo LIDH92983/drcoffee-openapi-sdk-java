@@ -1,4 +1,4 @@
-package model;
+package sdk.model;
 
 public class ResponseData<T> {
   private int code;
