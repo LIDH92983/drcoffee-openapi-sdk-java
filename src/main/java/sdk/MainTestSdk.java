@@ -7,9 +7,9 @@ import java.util.Map;
 public class MainTestSdk {
   public static void main(String[] args) {
     DrCoffeeSdk sdk = new DrCoffeeSdk(
-        "client-20250324140412-71687eaf07fc6000c8b44200cf6dcfcc5763bb8f1df767bec30a665ab26a14",
-        "8JVZ2IO0PPQHUOKNNHS0GZTZ9ABRPPC5N6WFXIZYI9W",
-        "https://test.t8s.dr-coffee.cn"
+        "xxxxxxxxxxxxxxxxxxxxxxxx",
+        "xxxxxxxxxxxxxxxx",
+        "xxxxxxxxxxxxxxxxxxxxxx"
     );
 
     // 获取 token
